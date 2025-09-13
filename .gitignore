@@ -1,0 +1,39 @@
+# Ignore build output and user-specific files
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore configuration development files
+appsettings.Development.json
+
+# Ignore NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Ignore Visual Studio Code workspace settings
+.vscode/
+
+# Ignore Rider IDE files
+.idea/
+
+# Ignore ASP.NET publish output
+wwwroot/
+
+# Ignore test results
+TestResults/
+*.trx
+
+# Ignore logs
+*.log
+
+# Ignore environment files
+.env
+
+# Allow standard folders (exception)
+!src/
+!docs/
+!tests/
